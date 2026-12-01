@@ -87,7 +87,7 @@ GitHub Pages levará 1-3 minutos para fazer o deploy.
 
 Seu site estará disponível em:
 ```
-https://linnoff88-dev.github.io/
+https://linnoff88-dev.github.io/arckhe-fdf/
 ```
 
 ### Domínio Customizado (Opcional)
@@ -97,7 +97,7 @@ Se você tiver um domínio (exemplo: `ARCKHÉ AI`):
 1. Configure DNS do seu domínio:
    - Tipo: `CNAME`
    - Nome: `designer-do-futuro` (ou `@` para apex)
-   - Valor: `https://linnoff88-dev.github.io`
+   - Valor: `https://linnoff88-dev.github.io/arckhe-fdf`
 
 2. No GitHub Pages settings:
    - Custom domain: `designer-do-futuro.ARCKHÉ AI`
@@ -177,9 +177,9 @@ Ver [contributing.md](./contributing.md) para instruções completas.
 GitHub Pages irá servir de /website/:
 
 website/
-├── index.html              → https://linnoff88-dev.github.io/
+├── index.html              → https://linnoff88-dev.github.io/arckhe-fdf/
 ├── trilhas/
-│   └── iniciante.html      → https://linnoff88-dev.github.io/
+│   └── iniciante.html      → https://linnoff88-dev.github.io/arckhe-fdf/
 ├── css/                    → Seus estilos customizados
 ├── js/                     → Scripts adicionais
 └── assets/                 → Imagens, ícones, etc.
@@ -284,7 +284,7 @@ Para rastrear visitantes, adicione Google Analytics ou similar:
 
 Se tudo deu certo, seu site está no ar em:
 
-**https://linnoff88-dev.github.io/
+**https://linnoff88-dev.github.io/arckhe-fdf/
 
 Compartilhe o link e comece a receber alunos! 🚀
 
@@ -294,6 +294,6 @@ Compartilhe o link e comece a receber alunos! 🚀
 
 **Feito com ❤️ pela comunidade ARCKHÉ**
 
-[Ver Site](https://linnoff88-dev.github.io/ | [Reportar Problema](https://github.com/linnoff88-dev/arckhe-fdf/issues)
+[Ver Site](https://linnoff88-dev.github.io/arckhe-fdf/ | [Reportar Problema](https://github.com/linnoff88-dev/arckhe-fdf/issues)
 
 </div>

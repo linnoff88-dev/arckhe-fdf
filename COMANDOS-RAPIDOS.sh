@@ -82,7 +82,7 @@ if [ $? -eq 0 ]; then
     echo "   - Folder: /website"
     echo ""
     echo "2. Aguarde 2-3 minutos e acesse:"
-    echo "   https://linnoff88-dev.github.io/arckhe-/"
+    echo "   https://linnoff88-dev.github.io/arckhe-fdf/arckhe-/"
     echo ""
     echo "3. Veja SETUP-INICIAL.md para próximos passos detalhados"
 else

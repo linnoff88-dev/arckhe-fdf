@@ -1,183 +1,179 @@
-# ê°Å¸Å½Â¨ Designer do Futuro
+[![arckhe-fdf — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fdf/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# 🎨 Designer do Futuro
 ## *Criatividade Amplificada com IA*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/
-[![Community](https://img.shields.io/badge/Community-ARCKHê AI-green)](https://ARCKHê AI)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fdf/FDF/)
+[![Community](https://img.shields.io/badge/Community-ARCKHÉ AI-green)](https://linnoff88-dev.github.io/arckhe-fdf)
 
-> **Democratizando o acesso êÂ  criaêÂ§êÂ£o de imagens profissionais com IA atravêÂ©s de educaêÂ§êÂ£o gratuita e comunidades ativas.**
+> **Democratizando o acesso à criação de imagens profissionais com IA através de educação gratuita e comunidades ativas.**
 
 ---
 
-## ê°Å¸Å½Â¯ Sobre o Projeto
+## 🎯 Sobre o Projeto
 
-**Designer do Futuro** êÂ© um projeto educacional gratuito e open-source que capacita pessoas de diferentes perfis a criarem imagens impactantes usando InteligêÂªncia Artificial, transformando-as em criadores profissionais da nova era digital.
+**Designer do Futuro** é um projeto educacional gratuito e open-source que capacita pessoas de diferentes perfis a criarem imagens impactantes usando Inteligência Artificial, transformando-as em criadores profissionais da nova era digital.
 
-### MissêÂ£o
-Democratizar o acesso êÂ  criaêÂ§êÂ£o visual profissional, mostrando que vocêÂª **nêÂ£o precisa ser designer** para criar imagens incrêÂ­veis - vocêÂª sêÂ³ precisa aprender a **dirigir a IA**.
+### Missão
+Democratizar o acesso à criação visual profissional, mostrando que você **não precisa ser designer** para criar imagens incríveis - você só precisa aprender a **dirigir a IA**.
 
 ### Impacto Social
-- ê¢Åâ¦ EducaêÂ§êÂ£o 100% gratuita
-- ê¢Åâ¦ MêÂºltiplas trilhas para diferentes perfis
-- ê¢Åâ¦ Comunidade colaborativa
-- ê¢Åâ¦ ConteêÂºdo open-source
-- ê¢Åâ¦ AcessêÂ­vel a todos
+- ✅ Educação 100% gratuita
+- ✅ Múltiplas trilhas para diferentes perfis
+- ✅ Comunidade colaborativa
+- ✅ Conteúdo open-source
+- ✅ Acessível a todos
 
 ---
 
-## ê°Å¸Å½â Trilhas de Aprendizado
+## 🎓 Trilhas de Aprendizado
 
 Escolha a trilha ideal para seu perfil:
 
-### ê°Å¸ÅÅ¸ [Trilha Iniciante](./trilhas/iniciante/README.md)
-**Para:** Pessoas sem experiêÂªncia em design que querem criar imagens com IA
+### 🌟 [Trilha Iniciante](./trilhas/iniciante/README.md)
+**Para:** Pessoas sem experiência em design que querem criar imagens com IA
 
-- **DuraêÂ§êÂ£o:** 4 semanas | 30 horas
-- **O que vocêÂª vai aprender:**
+- **Duração:** 4 semanas | 30 horas
+- **O que você vai aprender:**
   - Mentalidade do criador
   - Fundamentos visuais simplificados
   - Seus primeiros prompts
-  - Ferramentas gratuitas acessêÂ­veis
+  - Ferramentas gratuitas acessíveis
 - **Projeto Final:** Pack de 15 imagens para redes sociais
 
-[ê°Å¸ââ° ComeêÂ§ar Trilha Iniciante](./trilhas/iniciante/README.md)
+[👉 Começar Trilha Iniciante](./trilhas/iniciante/README.md)
 
 ---
 
-### ê¢Å¡Â¡ [Trilha TêÂ©cnico](./trilhas/tecnico/README.md)
-**Para:** Profissionais de êÂ¡reas criativas (marketing, social media, empreendedores)
+### ⚡ [Trilha Técnico](./trilhas/tecnico/README.md)
+**Para:** Profissionais de áreas criativas (marketing, social media, empreendedores)
 
-- **DuraêÂ§êÂ£o:** 6 semanas | 50 horas
-- **O que vocêÂª vai aprender:**
-  - TransiêÂ§êÂ£o profissional
-  - Engenharia de prompt avanêÂ§ada
-  - DireêÂ§êÂ£o criativa aplicada
+- **Duração:** 6 semanas | 50 horas
+- **O que você vai aprender:**
+  - Transição profissional
+  - Engenharia de prompt avançada
+  - Direção criativa aplicada
   - Ferramentas profissionais
-  - PêÂ³s-produêÂ§êÂ£o inteligente
-  - AplicaêÂ§êÂµes para negêÂ³cios
+  - Pós-produção inteligente
+  - Aplicações para negócios
 - **Projeto Final:** Identidade visual completa de uma marca
 
-[ê°Å¸ââ° ComeêÂ§ar Trilha TêÂ©cnico](./trilhas/tecnico/README.md)
+[👉 Começar Trilha Técnico](./trilhas/tecnico/README.md)
 
 ---
 
-### ê°Å¸ââ [Trilha Masterclass](./trilhas/masterclass/README.md)
+### 👑 [Trilha Masterclass](./trilhas/masterclass/README.md)
 **Para:** Designers, artistas e criativos que querem se especializar em IA
 
-- **DuraêÂ§êÂ£o:** 8 semanas | 70 horas
-- **O que vocêÂª vai aprender:**
-  - O futuro da profissêÂ£o
-  - DomêÂ­nio avanêÂ§ado de ferramentas
-  - DireêÂ§êÂ£o de arte avanêÂ§ada
-  - EspecializaêÂ§êÂµes têÂ©cnicas
-  - ProduêÂ§êÂ£o em escala
-  - MonetizaêÂ§êÂ£o avanêÂ§ada
-  - Comunidade e lideranêÂ§a
+- **Duração:** 8 semanas | 70 horas
+- **O que você vai aprender:**
+  - O futuro da profissão
+  - Domínio avançado de ferramentas
+  - Direção de arte avançada
+  - Especializações técnicas
+  - Produção em escala
+  - Monetização avançada
+  - Comunidade e liderança
 - **Projeto Final:** Portfolio completo + 3 projetos profissionais especializados
 
-[ê°Å¸ââ° ComeêÂ§ar Trilha Masterclass](./trilhas/masterclass/README.md)
+[👉 Começar Trilha Masterclass](./trilhas/masterclass/README.md)
 
 ---
 
-### ê°Å¸âÂ¼ [Trilha Empreendedores](./trilhas/empreendedores/README.md)
-**Para:** Donos de negêÂ³cio, freelancers, creators
+### 💼 [Trilha Empreendedores](./trilhas/empreendedores/README.md)
+**Para:** Donos de negócio, freelancers, creators
 
-- **DuraêÂ§êÂ£o:** 5 semanas | 40 horas
-- **O que vocêÂª vai aprender:**
-  - IA para seu negêÂ³cio
-  - CriaêÂ§êÂ£o rêÂ¡pida e eficiente
+- **Duração:** 5 semanas | 40 horas
+- **O que você vai aprender:**
+  - IA para seu negócio
+  - Criação rápida e eficiente
   - Marketing visual
-  - Ferramentas para negêÂ³cios
+  - Ferramentas para negócios
   - Do zero ao resultado
-- **Projeto Final:** Campanha visual completa para seu negêÂ³cio
+- **Projeto Final:** Campanha visual completa para seu negócio
 
-[ê°Å¸ââ° ComeêÂ§ar Trilha Empreendedores](./trilhas/empreendedores/README.md)
+[👉 Começar Trilha Empreendedores](./trilhas/empreendedores/README.md)
 
 ---
 
-## ê°Å¸ÂËê¯Â¸Â Comunidades ARCKHê
+## 🏘️ Comunidades ARCKHÉ AI
 
-### ê°Å¸Å½Â¯ [ARCKHê AI](./comunidade/ARCKHê-club.md) - Gratuito
+### 🎯 [ARCKHÉ AI](./comunidade/arckhe-club.md) - Gratuito
 A comunidade aberta para todos os alunos:
 
-- ê¢Åâ¦ Acesso a todas as 4 trilhas educacionais
-- ê¢Åâ¦ FêÂ³rum de discussêÂµes
-- ê¢Åâ¦ Desafios mensais
-- ê¢Åâ¦ Certificados de conclusêÂ£o
-- ê¢Åâ¦ Galeria comunitêÂ¡ria
-- ê¢Åâ¦ Eventos online gratuitos
+- ✅ Acesso a todas as 4 trilhas educacionais
+- ✅ Fórum de discussões
+- ✅ Desafios mensais
+- ✅ Certificados de conclusão
+- ✅ Galeria comunitária
+- ✅ Eventos online gratuitos
 
-[ê°Å¸ââ° Participar do ARCKHê AI](./comunidade/ARCKHê-club.md)
-
----
-
-### ê¢ÅÂ¨ [ARCKHê.VIP](./comunidade/ARCKHê-vip.md) - Premium
-Comunidade premium com benefêÂ­cios exclusivos:
-
-- ê¢Â­Â Tudo do ARCKHê AI +
-- ê¢Â­Â Mentorias mensais ao vivo
-- ê¢Â­Â Feedback personalizado em projetos
-- ê¢Â­Â Workshops exclusivos
-- ê¢Â­Â Networking com profissionais
-- ê¢Â­Â CertificaêÂ§êÂµes avanêÂ§adas
-- ê¢Â­Â Vagas de emprego e freelas
-
-[ê°Å¸ââ° Conhecer ARCKHê.VIP](./comunidade/ARCKHê-vip.md)
+[👉 Participar do ARCKHÉ AI](./comunidade/arckhe-club.md)
 
 ---
 
-## ê°Å¸âÅ¡ Recursos
+### ✨ [ARCKHÉ AI.VIP](./comunidade/arckhe-vip.md) - Premium
+Comunidade premium com benefícios exclusivos:
+
+- ⭐ Tudo do ARCKHÉ AI +
+- ⭐ Mentorias mensais ao vivo
+- ⭐ Feedback personalizado em projetos
+- ⭐ Workshops exclusivos
+- ⭐ Networking com profissionais
+- ⭐ Certificações avançadas
+- ⭐ Vagas de emprego e freelas
+
+[👉 Conhecer ARCKHÉ AI.VIP](./comunidade/arckhe-vip.md)
+
+---
+
+## 📚 Recursos
 
 ### [Biblioteca de Prompts](./recursos/prompts/biblioteca-prompts.md)
-Mais de 100 prompts prontos para usar, organizados por categoria e nêÂ­vel de dificuldade.
+Mais de 100 prompts prontos para usar, organizados por categoria e nível de dificuldade.
 
-### [Galeria de ReferêÂªncias](./recursos/referencias/)
-Moodboards, exemplos e inspiraêÂ§êÂµes visuais curadas pela comunidade.
+### [Galeria de Referências](./recursos/referencias/)
+Moodboards, exemplos e inspirações visuais curadas pela comunidade.
 
 ### [Checklists](./recursos/checklists/)
-Listas de verificaêÂ§êÂ£o para projetos, qualidade e processos criativos.
+Listas de verificação para projetos, qualidade e processos criativos.
 
-### [GlossêÂ¡rio](./recursos/glossario.md)
-Termos essenciais de design, IA e criaêÂ§êÂ£o visual.
+### [Glossário](./recursos/glossario.md)
+Termos essenciais de design, IA e criação visual.
 
 ---
 
-## ê°Å¸Å½Â¨ Design System
+## 🎨 Design System
 
-Este projeto utiliza um design system adaptado do **FEP (Fundamentos e Engenharia de Prompt)**, garantindo consistêÂªncia visual e experiêÂªncia de usuêÂ¡rio profissional.
+Este projeto utiliza um design system adaptado do **FEP (Fundamentos e Engenharia de Prompt)**, garantindo consistência visual e experiência de usuário profissional.
 
-[ê°Å¸ââ Ver Design System Completo](./design-system/README.md)
+[📖 Ver Design System Completo](./design-system/README.md)
 
 ### Cores por Trilha
 
 ```css
-ê°Å¸ÅÅ¸ Iniciante:      #10B981  /* Verde Emerald */
-ê¢Å¡Â¡ TêÂ©cnico:        #3B82F6  /* Azul Blue */
-ê°Å¸ââ Masterclass:    #8B5CF6  /* Roxo Purple */
-ê°Å¸âÂ¼ Empreendedor:   #F59E0B  /* êâmbar */
+🌟 Iniciante:      #10B981  /* Verde Emerald */
+⚡ Técnico:        #3B82F6  /* Azul Blue */
+👑 Masterclass:    #8B5CF6  /* Roxo Purple */
+💼 Empreendedor:   #F59E0B  /* Âmbar */
 ```
 
 ---
 
-## ê°Å¸Å¡â¬ Como ComeêÂ§ar
+## 🚀 Como Começar
 
 ### 1. Escolha sua trilha
 Identifique qual trilha se alinha melhor ao seu perfil e objetivos.
 
 ### 2. Entre na comunidade
-Junte-se ao [ARCKHê AI](./comunidade/ARCKHê-club.md) e conecte-se com outros alunos.
+Junte-se ao [ARCKHÉ AI](./comunidade/arckhe-club.md) e conecte-se com outros alunos.
 
 ### 3. Comece a aprender
-Siga o conteêÂºdo do MêÂ³dulo 1 da sua trilha escolhida.
+Siga o conteúdo do Módulo 1 da sua trilha escolhida.
 
 ### 4. Pratique
-FaêÂ§a os exercêÂ­cios prêÂ¡ticos de cada mêÂ³dulo.
+Faça os exercícios práticos de cada módulo.
 
 ### 5. Compartilhe
 Poste seus projetos na galeria da comunidade e receba feedback.
@@ -187,74 +183,67 @@ Finalize o projeto final e receba seu certificado.
 
 ---
 
-## ê°Å¸Â¤Â Como Contribuir
+## 🤝 Como Contribuir
 
-Este êÂ© um projeto open-source e sua contribuiêÂ§êÂ£o êÂ© muito bem-vinda!
+Este é um projeto open-source e sua contribuição é muito bem-vinda!
 
 ### Formas de contribuir:
-- ê°Å¸âÂ Melhorar conteêÂºdo existente
-- ê¢ÅÂ¨ Criar novos exercêÂ­cios e exemplos
-- ê°Å¸Å½Â¨ Adicionar referêÂªncias visuais
-- ê°Å¸Ââº Reportar erros ou problemas
-- ê°Å¸âÂ¡ Sugerir novos têÂ³picos ou trilhas
-- ê°Å¸ÅÂ Traduzir conteêÂºdo
+- 📝 Melhorar conteúdo existente
+- ✨ Criar novos exercícios e exemplos
+- 🎨 Adicionar referências visuais
+- 🐛 Reportar erros ou problemas
+- 💡 Sugerir novos tópicos ou trilhas
+- 🌍 Traduzir conteúdo
 
-[ê°Å¸ââ Guia de ContribuiêÂ§êÂ£o](./docs/contributing.md)
+[📖 Guia de Contribuição](./docs/contributing.md)
 
 ---
 
-## ê°Å¸ââ DocumentaêÂ§êÂ£o
+## 📖 Documentação
 
-- [Guia de InstalaêÂ§êÂ£o](./docs/guia-instalacao.md)
+- [Guia de Instalação](./docs/guia-instalacao.md)
 - [Como Contribuir](./docs/contributing.md)
 - [Roadmap](./docs/roadmap.md)
 - [FAQ](./docs/faq.md)
 
 ---
 
-## ê°Å¸ÅÅ¸ Destaques da Comunidade
+## 🌟 Destaques da Comunidade
 
 Em breve: Galeria com os melhores projetos criados pelos alunos!
 
 ---
 
-## ê°Å¸âÅ LicenêÂ§a
+## 📜 Licença
 
-Este projeto estêÂ¡ licenciado sob a [LicenêÂ§a MIT](./LICENSE) - veja o arquivo LICENSE para detalhes.
-
----
-
-## ê°Å¸âÂ¬ Contato e Suporte
-
-- ê°Å¸âÂ¬ **Discord:** Em breve
-- ê°Å¸Ââ¢ **GitHub Discussions:** [DiscussêÂµes](https://github.com/linnoff88-dev/arckhe-fdf/discussions)
-- ê°Å¸âÂ§ **Email:** linnoff88-dev@gmail.com
-- ê°Å¸ÅÂ **Website:** [https://linnoff88-dev.github.io/
+Este projeto está licenciado sob a [Licença MIT](./LICENSE) - veja o arquivo LICENSE para detalhes.
 
 ---
 
-## ê°Å¸â¢Â Agradecimentos
+## 💬 Contato e Suporte
 
-Este projeto êÂ© possêÂ­vel graêÂ§as a:
-- Todos os alunos e membros da comunidade ARCKHê
+- 💬 **Discord:** Em breve
+- 🐙 **GitHub Discussions:** [Discussões](https://github.com/linnoff88-dev/FDF/discussions)
+- 📧 **Email:** linnoff88-dev@gmail.com
+- 🌐 **Website:** [https://linnoff88-dev.github.io/arckhe-fdf/FDF](https://linnoff88-dev.github.io/arckhe-fdf/FDF/)
+
+---
+
+## 🙏 Agradecimentos
+
+Este projeto é possível graças a:
+- Todos os alunos e membros da comunidade ARCKHÉ AI
 - Contribuidores open-source
-- Ferramentas de IA que democratizaram a criaêÂ§êÂ£o visual
+- Ferramentas de IA que democratizaram a criação visual
 
 ---
 
 <div align="center">
 
-**ê°Å¸Å½Â¨ Designer do Futuro** - Criatividade Amplificada com IA
+**🎨 Designer do Futuro** - Criatividade Amplificada com IA
 
-Feito com ê¢ÂÂ¤ê¯Â¸Â pela comunidade ARCKHê
+Feito com ❤️ pela comunidade ARCKHÉ AI
 
-[ê°Å¸ÅÂ Website](https://linnoff88-dev.github.io/ ê¢â¬Â¢ [ê°Å¸âÅ¡ DocumentaêÂ§êÂ£o](./docs/) ê¢â¬Â¢ [ê°Å¸âÂ¬ DiscussêÂµes](https://github.com/linnoff88-dev/arckhe-fdf/discussions) ê¢â¬Â¢ [ê¢Â­Â GitHub](https://github.com/linnoff88-dev/FDF)
+[🌐 Website](https://linnoff88-dev.github.io/arckhe-fdf/FDF/) • [📚 Documentação](./docs/) • [💬 Discussões](https://github.com/linnoff88-dev/FDF/discussions) • [⭐ GitHub](https://github.com/linnoff88-dev/FDF)
 
-</div>
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
 </div>

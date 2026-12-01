@@ -8,7 +8,7 @@
 
 📧 Repositório: https://github.com/linnoff88-dev/FDF
 📧 Email: linnoff88-dev@gmail.com
-🌐 Site (após deploy): https://linnoff88-dev.github.io/
+🌐 Site (após deploy): https://linnoff88-dev.github.io/arckhe-fdf/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -113,7 +113,7 @@ Total: ~15 minutos até o site estar no ar!
 
 🎯 APÓS O DEPLOY:
 
-1. ✅ Site estará em: https://linnoff88-dev.github.io/
+1. ✅ Site estará em: https://linnoff88-dev.github.io/arckhe-fdf/
 2. ✅ Trilha Iniciante estará acessível
 3. ✅ Biblioteca de prompts disponível
 4. ✅ Pronto para receber alunos!

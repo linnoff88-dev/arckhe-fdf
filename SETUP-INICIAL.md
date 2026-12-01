@@ -64,7 +64,7 @@ git push -u origin main
 
 3. Aguarde 2-3 minutos
 
-4. Acesse: https://linnoff88-dev.github.io/
+4. Acesse: https://linnoff88-dev.github.io/arckhe-fdf/
 
 ### Opçêo B: Via GitHub CLI (se tiver instalado)
 
@@ -79,7 +79,7 @@ gh repo edit --enable-pages --pages-branch main --pages-path /website
 Edite o `README.md` principal e atualize os links:
 
 ```markdown
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fdf/
 ```
 
 Commit e push:
@@ -112,7 +112,7 @@ git push
    🎨 Aprenda a criar imagens profissionais com IA. Curso 100% gratuito e open-source com 4 trilhas educacionais. By ARCKHÉ AI
    ```
 
-5. Website: `https://linnoff88-dev.github.io/
+5. Website: `https://linnoff88-dev.github.io/arckhe-fdf/
 
 ---
 
@@ -165,7 +165,7 @@ Mas isso é **opcional** - o método básico já funciona perfeitamente!
 
 Após 2-3 minutos do deploy:
 
-1. Acesse: **https://linnoff88-dev.github.io/
+1. Acesse: **https://linnoff88-dev.github.io/arckhe-fdf/
 
 2. Teste:
    - [x] Landing page carrega
@@ -215,7 +215,7 @@ No GitHub:
 - 📖 Documentaçêo ARCKHÉ AI e ARCKHÉ.VIP
 
 ### 🚀 Acesse:
-https://linnoff88-dev.github.io/
+https://linnoff88-dev.github.io/arckhe-fdf/
 
 ### 📝 Próximos Passos:
 - Trilha Técnico (em desenvolvimento)
@@ -255,7 +255,7 @@ Após seguir todos os passos:
 
 - [ ] Código no GitHub
 - [ ] GitHub Pages configurado e funcionando
-- [ ] Site acessível em https://linnoff88-dev.github.io/
+- [ ] Site acessível em https://linnoff88-dev.github.io/arckhe-fdf/
 - [ ] Topics configurados
 - [ ] Description e website adicionados
 - [ ] Issues/Discussions habilitados
@@ -280,7 +280,7 @@ Curso COMPLETO e 100% GRATUITO para aprender a criar imagens profissionais com I
 ✅ Certificado de conclusêo
 ✅ Open-source
 
-🔗 https://linnoff88-dev.github.io/
+🔗 https://linnoff88-dev.github.io/arckhe-fdf/
 
 #IA #Design #EducaçêoGratuita #OpenSource
 ```
@@ -299,7 +299,7 @@ O projeto é open-source e inclui:
 - Projeto prático final
 - Certificado de conclusêo
 
-Acesse: https://linnoff88-dev.github.io/
+Acesse: https://linnoff88-dev.github.io/arckhe-fdf/
 
 O projeto é voltado para a democratizaçêo do acesso à criaçêo visual através da IA.
 
@@ -322,7 +322,7 @@ Um projeto educacional open-source que ensina criaçêo de imagens profissionais
 
 O objetivo é democratizar o acesso à criaçêo visual, mostrando que você nêo precisa ser designer para criar imagens incríveis - só precisa aprender a dirigir a IA.
 
-Link: https://linnoff88-dev.github.io/
+Link: https://linnoff88-dev.github.io/arckhe-fdf/
 GitHub: https://github.com/linnoff88-dev/FDF
 
 Feedbacks e contribuições sêo muito bem-vindos!
@@ -364,7 +364,7 @@ Você criou e lançou um projeto educacional completo e profissional!
 
 **🚀 Projeto no ar e pronto para impactar vidas!**
 
-[Ver Site](https://linnoff88-dev.github.io/ | [Ver no GitHub](https://github.com/linnoff88-dev/FDF)
+[Ver Site](https://linnoff88-dev.github.io/arckhe-fdf/ | [Ver no GitHub](https://github.com/linnoff88-dev/FDF)
 
 **Feito com ❤️ para democratizar a criaçêo visual com IA**
 
