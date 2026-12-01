@@ -76,7 +76,7 @@ if [ $? -eq 0 ]; then
     echo -e "${GREEN}🎉 SUCESSO! Projeto enviado para GitHub${NC}"
     echo ""
     echo "Próximos passos:"
-    echo "1. Configure GitHub Pages em: https://github.com/linnoff88-dev/FDF/settings/pages"
+    echo "1. Configure GitHub Pages em: https://github.com/linnoff88-dev/arckhe-FDF/settings/pages"
     echo "   - Source: Deploy from a branch"
     echo "   - Branch: main"
     echo "   - Folder: /website"

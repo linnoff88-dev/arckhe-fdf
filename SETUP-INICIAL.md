@@ -54,7 +54,7 @@ git push -u origin main
 
 ### Opçêo A: Via Interface Web
 
-1. Acesse: https://github.com/linnoff88-dev/FDF/settings/pages
+1. Acesse: https://github.com/linnoff88-dev/arckhe-fdf/settings/pages
 
 2. Configure:
    - **Source:** Deploy from a branch
@@ -118,7 +118,7 @@ git push
 
 ## 6️⃣ Habilitar Features do Repositório
 
-Em https://github.com/linnoff88-dev/FDF/settings:
+Em https://github.com/linnoff88-dev/arckhe-fdf/settings:
 
 ### General
 - [x] Issues
@@ -175,7 +175,7 @@ Após 2-3 minutos do deploy:
    - [x] JavaScript funciona (menu mobile)
 
 3. Se algo nêo funcionar:
-   - Verifique GitHub Actions: https://github.com/linnoff88-dev/FDF/actions
+   - Verifique GitHub Actions: https://github.com/linnoff88-dev/arckhe-fdf/actions
    - Aguarde mais alguns minutos
    - Force refresh: Ctrl + Shift + R
 
@@ -192,7 +192,7 @@ git push origin v1.0.0
 ```
 
 No GitHub:
-1. Vá em: https://github.com/linnoff88-dev/FDF/releases/new
+1. Vá em: https://github.com/linnoff88-dev/arckhe-fdf/releases/new
 2. Choose tag: v1.0.0
 3. Release title: "Designer do Futuro v1.0.0 - Trilha Iniciante"
 4. Descriçêo:
@@ -232,7 +232,7 @@ https://linnoff88-dev.github.io/
 
 Para evitar commits acidentais direto na main:
 
-1. Vá em: https://github.com/linnoff88-dev/FDF/settings/branches
+1. Vá em: https://github.com/linnoff88-dev/arckhe-fdf/settings/branches
 2. Clique em "Add rule"
 3. Branch name pattern: `main`
 4. Marque:
@@ -336,8 +336,8 @@ Feedbacks e contribuições sêo muito bem-vindos!
 
 Se algo nêo funcionar:
 
-1. **Verifique Actions:** https://github.com/linnoff88-dev/FDF/actions
-2. **Verifique Settings:** https://github.com/linnoff88-dev/FDF/settings/pages
+1. **Verifique Actions:** https://github.com/linnoff88-dev/arckhe-fdf/actions
+2. **Verifique Settings:** https://github.com/linnoff88-dev/arckhe-fdf/settings/pages
 3. **Force refresh:** Ctrl+Shift+R no navegador
 4. **Aguarde:** GitHub Pages pode levar até 10 minutos em casos raros
 

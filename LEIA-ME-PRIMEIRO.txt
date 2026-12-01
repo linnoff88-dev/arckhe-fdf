@@ -47,7 +47,7 @@ Execute no terminal:
     ./COMANDOS-RAPIDOS.sh
 
 Depois configure GitHub Pages:
-https://github.com/linnoff88-dev/FDF/settings/pages
+https://github.com/linnoff88-dev/arckhe-fdf/settings/pages
 - Source: Deploy from a branch
 - Branch: main  
 - Folder: /website

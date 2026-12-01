@@ -1,8 +1,8 @@
 # ê°Å¸Å½Â¨ Designer do Futuro
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 ## *Criatividade Amplificada com IA*
@@ -227,9 +227,9 @@ Este projeto estêÂ¡ licenciado sob a [LicenêÂ§a MIT](./LICENSE) - veja
 ## ê°Å¸âÂ¬ Contato e Suporte
 
 - ê°Å¸âÂ¬ **Discord:** Em breve
-- ê°Å¸Ââ¢ **GitHub Discussions:** [DiscussêÂµes](https://github.com/linnoff88-dev/FDF/discussions)
+- ê°Å¸Ââ¢ **GitHub Discussions:** [DiscussêÂµes](https://github.com/linnoff88-dev/arckhe-fdf/discussions)
 - ê°Å¸âÂ§ **Email:** linnoff88-dev@gmail.com
-- ê°Å¸ÅÂ **Website:** [linnoff88-dev.github.io/
+- ê°Å¸ÅÂ **Website:** [https://linnoff88-dev.github.io/
 
 ---
 
@@ -248,13 +248,13 @@ Este projeto êÂ© possêÂ­vel graêÂ§as a:
 
 Feito com ê¢ÂÂ¤ê¯Â¸Â pela comunidade ARCKHê
 
-[ê°Å¸ÅÂ Website](https://linnoff88-dev.github.io/ ê¢â¬Â¢ [ê°Å¸âÅ¡ DocumentaêÂ§êÂ£o](./docs/) ê¢â¬Â¢ [ê°Å¸âÂ¬ DiscussêÂµes](https://github.com/linnoff88-dev/FDF/discussions) ê¢â¬Â¢ [ê¢Â­Â GitHub](https://github.com/linnoff88-dev/FDF)
+[ê°Å¸ÅÂ Website](https://linnoff88-dev.github.io/ ê¢â¬Â¢ [ê°Å¸âÅ¡ DocumentaêÂ§êÂ£o](./docs/) ê¢â¬Â¢ [ê°Å¸âÂ¬ DiscussêÂµes](https://github.com/linnoff88-dev/arckhe-fdf/discussions) ê¢â¬Â¢ [ê¢Â­Â GitHub](https://github.com/linnoff88-dev/FDF)
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

@@ -75,7 +75,7 @@ git push origin main
 
 2. **Ative GitHub Pages:**
 
-- Vá em: `https://github.com/linnoff88-dev/FDF/settings/pages`
+- Vá em: `https://github.com/linnoff88-dev/arckhe-fdf/settings/pages`
 - Source: `Deploy from a branch`
 - Branch: `main` (ou sua branch principal)
 - Folder: `/website`
@@ -97,7 +97,7 @@ Se você tiver um domínio (exemplo: `ARCKHÉ AI`):
 1. Configure DNS do seu domínio:
    - Tipo: `CNAME`
    - Nome: `designer-do-futuro` (ou `@` para apex)
-   - Valor: `linnoff88-dev.github.io`
+   - Valor: `https://linnoff88-dev.github.io`
 
 2. No GitHub Pages settings:
    - Custom domain: `designer-do-futuro.ARCKHÉ AI`
@@ -275,7 +275,7 @@ Para rastrear visitantes, adicione Google Analytics ou similar:
 **Problemas com deploy ou desenvolvimento?**
 
 - 📧 Email: linnoff88-dev@gmail.com
-- 🐙 GitHub Issues: https://github.com/linnoff88-dev/FDF/issues
+- 🐙 GitHub Issues: https://github.com/linnoff88-dev/arckhe-fdf/issues
 - 💬 Discord: discord.gg/ARCKHÉ-club (quando disponível)
 
 ---
@@ -294,6 +294,6 @@ Compartilhe o link e comece a receber alunos! 🚀
 
 **Feito com ❤️ pela comunidade ARCKHÉ**
 
-[Ver Site](https://linnoff88-dev.github.io/ | [Reportar Problema](https://github.com/linnoff88-dev/FDF/issues)
+[Ver Site](https://linnoff88-dev.github.io/ | [Reportar Problema](https://github.com/linnoff88-dev/arckhe-fdf/issues)
 
 </div>
