@@ -99,7 +99,7 @@ Escolha a trilha ideal para seu perfil:
 
 ## 🏘️ Comunidades ARCKHÉ AI
 
-### 🎯 [ARCKHÉ AI](./comunidade/arckhe-club.md) - Gratuito
+### 🎯 [ARCKHÉ AI](./comunidade/ARCKHÉ AI.md) - Gratuito
 A comunidade aberta para todos os alunos:
 
 - ✅ Acesso a todas as 4 trilhas educacionais
@@ -109,7 +109,7 @@ A comunidade aberta para todos os alunos:
 - ✅ Galeria comunitária
 - ✅ Eventos online gratuitos
 
-[👉 Participar do ARCKHÉ AI](./comunidade/arckhe-club.md)
+[👉 Participar do ARCKHÉ AI](./comunidade/ARCKHÉ AI.md)
 
 ---
 
@@ -167,7 +167,7 @@ Este projeto utiliza um design system adaptado do **FEP (Fundamentos e Engenhari
 Identifique qual trilha se alinha melhor ao seu perfil e objetivos.
 
 ### 2. Entre na comunidade
-Junte-se ao [ARCKHÉ AI](./comunidade/arckhe-club.md) e conecte-se com outros alunos.
+Junte-se ao [ARCKHÉ AI](./comunidade/ARCKHÉ AI.md) e conecte-se com outros alunos.
 
 ### 3. Comece a aprender
 Siga o conteúdo do Módulo 1 da sua trilha escolhida.

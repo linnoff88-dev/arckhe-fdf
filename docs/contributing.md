@@ -272,7 +272,7 @@ Violações serêo levadas a sério e podem resultar em banimento do projeto.
 
 **Nêo sabe por onde começar?**
 
-- 💬 Pergunte no [Discord](https://discord.gg/ARCKHÉ-club) canal #contribuidores
+- 💬 Pergunte no [Discord](https://discord.gg/ARCKHÉ AI) canal #contribuidores
 - 📧 Email: contribuidores@ARCKHÉ AI
 - 🐙 Abra uma [Discussion no GitHub](https://github.com/ARCKHÉ/designer-do-futuro/discussions)
 
@@ -308,7 +308,7 @@ Obrigado por contribuir com o Designer do Futuro! Sua ajuda torna a educaçêo e
 
 **🤝 Juntos somos mais fortes!**
 
-[Começar a Contribuir](https://github.com/ARCKHÉ/designer-do-futuro) | [Ver Issues](https://github.com/ARCKHÉ/designer-do-futuro/issues) | [Discord](https://discord.gg/ARCKHÉ-club)
+[Começar a Contribuir](https://github.com/ARCKHÉ/designer-do-futuro) | [Ver Issues](https://github.com/ARCKHÉ/designer-do-futuro/issues) | [Discord](https://discord.gg/ARCKHÉ AI)
 
 Feito com ❤️ pela comunidade ARCKHÉ
 

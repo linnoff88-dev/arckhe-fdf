@@ -276,7 +276,7 @@ Para rastrear visitantes, adicione Google Analytics ou similar:
 
 - 📧 Email: linnoff88-dev@gmail.com
 - 🐙 GitHub Issues: https://github.com/linnoff88-dev/arckhe-fdf/issues
-- 💬 Discord: discord.gg/ARCKHÉ-club (quando disponível)
+- 💬 Discord: discord.gg/ARCKHÉ AI (quando disponível)
 
 ---
 

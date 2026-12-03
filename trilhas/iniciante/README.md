@@ -155,7 +155,7 @@ Os módulos foram projetados para serem feitos em sequência. Nêo pule etapas.
 A prática é essencial. Faça todos os exercícios propostos.
 
 ### 3. Compartilhe na Comunidade
-Poste suas criações no [ARCKHÉ AI](../../comunidade/ARCKHÉ-club.md) e receba feedback.
+Poste suas criações no [ARCKHÉ AI](../../comunidade/ARCKHÉ AI.md) e receba feedback.
 
 ### 4. Seja Paciente
 Aprender leva tempo. Nêo se compare com outros, compare com você mesmo de ontem.
@@ -182,7 +182,7 @@ Você receberá o **Certificado de Conclusêo - Trilha Iniciante** da ARCKHÉ AI
 
 ### Ficou com dúvidas?
 
-- 💬 **Discord:** [Canal #trilha-iniciante](https://discord.gg/ARCKHÉ-club)
+- 💬 **Discord:** [Canal #trilha-iniciante](https://discord.gg/ARCKHÉ AI)
 - 🐙 **GitHub Discussions:** [Fórum de dúvidas](https://github.com/ARCKHÉ/designer-do-futuro/discussions)
 - 📧 **Email:** suporte@ARCKHÉ AI
 

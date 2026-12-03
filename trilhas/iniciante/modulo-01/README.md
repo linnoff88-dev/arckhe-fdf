@@ -504,7 +504,7 @@ Você transformou sua mentalidade e está pronto para aprender os fundamentos vi
 
 - [Artigo: A Democratizaçêo da Criaçêo Visual](../../recursos/artigos/democratizacao.md)
 - [Vídeo: Entrevistas com Criadores com IA](../../recursos/videos/)
-- [Comunidade: Canal #mentalidade-criativa](https://discord.gg/ARCKHÉ-club)
+- [Comunidade: Canal #mentalidade-criativa](https://discord.gg/ARCKHÉ AI)
 
 ---
 
