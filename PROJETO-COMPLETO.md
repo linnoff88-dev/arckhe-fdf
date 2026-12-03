@@ -411,7 +411,7 @@ Pesos: 400, 500, 600, 700, 800
 - **Discord:** discord.gg/ARCKHÉ AI
 - **GitHub:** github.com/ARCKHÉ/designer-do-futuro
 - **Instagram:** @ARCKHÉ AI
-- **Twitter:** @ARCKHÉclub
+- **Twitter:** @ARCKHÉ AI
 - **LinkedIn:** linkedin.com/company/ARCKHÉ AI
 
 ---

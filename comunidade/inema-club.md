@@ -378,7 +378,7 @@ Nêo! Todos os cursos usam ferramentas gratuitas. Ferramentas pagas sêo opciona
 - 🐙 **GitHub:** [github.com/ARCKHÉ/designer-do-futuro](https://github.com/ARCKHÉ/designer-do-futuro)
 - 📧 **Newsletter:** [ARCKHÉ AI/newsletter](https://linnoff88-dev.github.io/arckhe-ai/)
 - 📸 **Instagram:** [@ARCKHÉ AI](https://instagram.com/ARCKHÉ AI)
-- 🐦 **Twitter:** [@ARCKHÉclub](https://twitter.com/ARCKHÉclub)
+- 🐦 **Twitter:** [@ARCKHÉ AI](https://twitter.com/ARCKHÉclub)
 - 💼 **LinkedIn:** [ARCKHÉ](https://linkedin.com/company/ARCKHÉ AI)
 
 ---
