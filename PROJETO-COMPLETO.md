@@ -56,7 +56,7 @@ designer-do-futuro/
 │   └── assets/                  📁 Pasta criada
 │
 ├── comunidade/                  ✅ Documentaçêo Comunidades
-│   ├── ARCKHÉ-club.md            ✅ Comunidade gratuita
+│   ├── ARCKHÉ AI.md            ✅ Comunidade gratuita
 │   ├── ARCKHÉ-vip.md             ✅ Comunidade premium
 │   └── codigo-conduta.md        📝 Para criar
 │
@@ -408,11 +408,11 @@ Pesos: 400, 500, 600, 700, 800
 
 - **Website:** ARCKHÉ AI/designer-do-futuro
 - **Email:** contato@ARCKHÉ AI
-- **Discord:** discord.gg/ARCKHÉ-club
+- **Discord:** discord.gg/ARCKHÉ AI
 - **GitHub:** github.com/ARCKHÉ/designer-do-futuro
 - **Instagram:** @ARCKHÉ AI
 - **Twitter:** @ARCKHÉclub
-- **LinkedIn:** linkedin.com/company/ARCKHÉ-club
+- **LinkedIn:** linkedin.com/company/ARCKHÉ AI
 
 ---
 
@@ -450,6 +450,6 @@ Copyright (c) 2025 ARCKHÉ AI
 
 Feito com ❤️ para democratizar a criaçêo visual com IA
 
-[Ver no GitHub](https://github.com/ARCKHÉ/designer-do-futuro) | [ARCKHÉ AI](https://ARCKHÉ AI)
+[Ver no GitHub](https://github.com/ARCKHÉ/designer-do-futuro) | [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
 
 </div>

@@ -97,7 +97,7 @@ O **ARCKHÉ AI** é a comunidade oficial e **100% gratuita** do projeto Designer
 
 ### 1. Entre no Discord
 
-**Link:** [discord.gg/ARCKHÉ-club](https://discord.gg/ARCKHÉ-club)
+**Link:** [discord.gg/ARCKHÉ AI](https://discord.gg/ARCKHÉ AI)
 
 **Canais Principais:**
 
@@ -137,7 +137,7 @@ O **ARCKHÉ AI** é a comunidade oficial e **100% gratuita** do projeto Designer
 
 ### 3. Assine a Newsletter
 
-**Link:** [ARCKHÉ AI/newsletter](https://ARCKHÉ AI/newsletter)
+**Link:** [ARCKHÉ AI/newsletter](https://linnoff88-dev.github.io/arckhe-ai/)
 
 Receba mensalmente:
 - Resumo do que rolou na comunidade
@@ -373,13 +373,13 @@ Nêo! Todos os cursos usam ferramentas gratuitas. Ferramentas pagas sêo opciona
 
 ## 🔗 Links Importantes
 
-- 🌐 **Website:** [ARCKHÉ AI/designer-do-futuro](https://ARCKHÉ AI/designer-do-futuro)
-- 💬 **Discord:** [discord.gg/ARCKHÉ-club](https://discord.gg/ARCKHÉ-club)
+- 🌐 **Website:** [ARCKHÉ AI/designer-do-futuro](https://linnoff88-dev.github.io/arckhe-ai/)
+- 💬 **Discord:** [discord.gg/ARCKHÉ AI](https://discord.gg/ARCKHÉ AI)
 - 🐙 **GitHub:** [github.com/ARCKHÉ/designer-do-futuro](https://github.com/ARCKHÉ/designer-do-futuro)
-- 📧 **Newsletter:** [ARCKHÉ AI/newsletter](https://ARCKHÉ AI/newsletter)
+- 📧 **Newsletter:** [ARCKHÉ AI/newsletter](https://linnoff88-dev.github.io/arckhe-ai/)
 - 📸 **Instagram:** [@ARCKHÉ AI](https://instagram.com/ARCKHÉ AI)
 - 🐦 **Twitter:** [@ARCKHÉclub](https://twitter.com/ARCKHÉclub)
-- 💼 **LinkedIn:** [ARCKHÉ](https://linkedin.com/company/ARCKHÉ-club)
+- 💼 **LinkedIn:** [ARCKHÉ](https://linkedin.com/company/ARCKHÉ AI)
 
 ---
 
@@ -403,7 +403,7 @@ imprensa@ARCKHÉ AI
 
 **🎯 Pronto para fazer parte da maior comunidade de criadores com IA do Brasil?**
 
-[Entrar no Discord](https://discord.gg/ARCKHÉ-club) | [Ver Trilhas](../trilhas/README.md) | [Conhecer ARCKHÉ.VIP](./ARCKHÉ-vip.md)
+[Entrar no Discord](https://discord.gg/ARCKHÉ AI) | [Ver Trilhas](../trilhas/README.md) | [Conhecer ARCKHÉ.VIP](./ARCKHÉ-vip.md)
 
 **ARCKHÉ AI** - Onde a criatividade encontra a tecnologia
 

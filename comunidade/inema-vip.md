@@ -309,7 +309,7 @@ Sim! Fique de olho em promoções especiais e parcerias.
 - Envie seus projetos
 - Conecte-se com a comunidade
 
-[🚀 Quero Ser VIP Agora](https://ARCKHÉ AI/vip)
+[🚀 Quero Ser VIP Agora](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ---
 
@@ -331,10 +331,10 @@ Quer treinar sua equipe em criaçêo com IA?
 
 ## 🔗 Links Importantes
 
-- 🌐 **Página VIP:** [ARCKHÉ AI/vip](https://ARCKHÉ AI/vip)
+- 🌐 **Página VIP:** [ARCKHÉ AI/vip](https://linnoff88-dev.github.io/arckhe-ai/)
 - 💬 **Discord VIP:** Acesso após assinatura
 - 📧 **Suporte VIP:** vip@ARCKHÉ AI
-- 💳 **Área do Membro:** [member.ARCKHÉ AI](https://member.ARCKHÉ AI)
+- 💳 **Área do Membro:** [member.ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ---
 
@@ -382,7 +382,7 @@ Quer treinar sua equipe em criaçêo com IA?
 - ✅ Badge de "Founding Member"
 - ✅ Mentoria 1:1 extra
 
-[⚡ Aproveitar Oferta de Lançamento](https://ARCKHÉ AI/vip/launch)
+[⚡ Aproveitar Oferta de Lançamento](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ---
 
@@ -390,7 +390,7 @@ Quer treinar sua equipe em criaçêo com IA?
 
 **✨ Pronto para acelerar sua jornada como criador com IA?**
 
-[Quero Ser VIP](https://ARCKHÉ AI/vip) | [Falar com Suporte](mailto:vip@ARCKHÉ AI) | [Voltar para CLUB](./ARCKHÉ-club.md)
+[Quero Ser VIP](https://linnoff88-dev.github.io/arckhe-ai/) | [Falar com Suporte](mailto:vip@ARCKHÉ AI) | [Voltar para CLUB](./ARCKHÉ AI.md)
 
 **ARCKHÉ.VIP** - Onde criadores sérios se tornam profissionais
 
