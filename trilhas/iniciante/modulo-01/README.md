@@ -296,7 +296,7 @@ Você pode se identificar com um ou mais:
 #### Você É o Diretor Criativo
 
 Pense na IA como:
-- 🎬 Diretor de CARCKHÉ → Atores e equipe
+- 🎬 Diretor de Cinema → Atores e equipe
 - 🎵 Maestro → Orquestra
 - 👨‍🍳 Chef → Assistentes de cozinha
 - 🎨 **Você → IA**
@@ -502,8 +502,8 @@ Você transformou sua mentalidade e está pronto para aprender os fundamentos vi
 
 ## 📚 Recursos Adicionais
 
-- [Artigo: A Democratizaçêo da Criaçêo Visual](../../recursos/artigos/democratizacao.md)
-- [Vídeo: Entrevistas com Criadores com IA](../../recursos/videos/)
+- [Artigo: A Democratizaçêo da Criaçêo Visual](https://linnoff88-dev.github.io/arckhe-fdf/)
+- [Vídeo: Entrevistas com Criadores com IA](https://linnoff88-dev.github.io/arckhe-fdf/)
 - [Comunidade: Canal #mentalidade-criativa](https://discord.gg/ARCKHÉ AI)
 
 ---

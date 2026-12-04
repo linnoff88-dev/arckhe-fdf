@@ -223,7 +223,7 @@ Aqui está uma lista simples e direta dos principais modelos de IA existentes at
 6. **MidJourney**: Foco em imagens artísticas e estilizadas. 
 7. **Imagen**: Google, gera imagens de alta qualidade a partir de texto. 
 8. **DreamBooth**: Personalizaçêo de imagens com base em dados específicos. 
-9. **Runway Gen-2**: Geraçêo de imagens e vídeos com estilo cARCKHÉtográfico. 
+9. **Runway Gen-2**: Geraçêo de imagens e vídeos com estilo cinematográfico. 
 10. **Leonardo.ai**: Design de jogos e arte conceitual, focado em qualidade. 
 11. **ControlNet**: Controle preciso de poses e estilos. 
 12. **DeepFloyd IF**: Detalhes textuais e realismo fotográfico. 
@@ -249,7 +249,7 @@ Aqui está a lista dos modelos lançados após 2023, com descrições simples:
  
 4. **Gemini 2.0 (2024)**: Modelo multimodal do Google que combina texto, imagem e áudio, com agentes autônomos para realizar tarefas. 
  
-5. **Runway Gen-2 (2024)**: Evoluçêo para criaçêo de imagens e vídeos com estilo cARCKHÉtográfico e transições suaves. 
+5. **Runway Gen-2 (2024)**: Evoluçêo para criaçêo de imagens e vídeos com estilo cinematográfico e transições suaves. 
  
 6. **Recraft V3 (2024)**: Plataforma de design visual que facilita a criaçêo e ediçêo de imagens para designers. 
  
@@ -382,7 +382,7 @@ Aqui está uma lista dos principais modelos de IA para geraçêo de imagens, jun
    - **Criado por**: Runway ML. 
    - **Características**: 
      - Geraçêo de imagens e vídeos a partir de texto. 
-     - Especialista em estilos cARCKHÉtográficos e transições suaves para multimídia. 
+     - Especialista em estilos cinematográficos e transições suaves para multimídia. 
  
 --- 
  

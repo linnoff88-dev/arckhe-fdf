@@ -174,7 +174,7 @@ Ao completar:
 
 Você receberá o **Certificado de Conclusêo - Trilha Iniciante** da ARCKHÉ AI.
 
-[Saiba mais sobre certificados](../../comunidade/certificados.md)
+[Saiba mais sobre certificados](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
@@ -211,8 +211,8 @@ Marque conforme avança:
 Após concluir esta trilha, você pode:
 
 1. **Continuar aprendendo:**
-   - [Trilha Técnico](../tecnico/README.md) - Nível intermediário
-   - [Trilha Empreendedores](../empreendedores/README.md) - Foco em negócios
+   - [Trilha Técnico](https://linnoff88-dev.github.io/arckhe-fdf/) - Nível intermediário
+   - [Trilha Empreendedores](https://linnoff88-dev.github.io/arckhe-fdf/) - Foco em negócios
 
 2. **Contribuir:**
    - Ajudar outros iniciantes
@@ -242,9 +242,9 @@ Após concluir esta trilha, você pode:
 ## 📚 Recursos Adicionais
 
 - [Biblioteca de Prompts](../../recursos/prompts/biblioteca-prompts.md)
-- [Galeria de Referências](../../recursos/referencias/)
-- [Checklists](../../recursos/checklists/)
-- [Glossário](../../recursos/glossario.md)
+- [Galeria de Referências](https://linnoff88-dev.github.io/arckhe-fdf/)
+- [Checklists](https://linnoff88-dev.github.io/arckhe-fdf/)
+- [Glossário](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 

@@ -155,7 +155,7 @@ atmosfera de liberdade e alegria pura,
 - `abstract` - abstrato
 
 **ESTILOS POPULARES:**
-- `cARCKHÉtic` - cinemático
+- `cinematic` - cinemático
 - `vintage` - vintage/retrô
 - `modern` - moderno
 - `futuristic` - futurista

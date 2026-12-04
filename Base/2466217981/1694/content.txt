@@ -13,7 +13,7 @@ MENSAGEM 1
 Autor: ARCKHÉ
 Data: 2025-07-05T01:16:26+00:00
 Texto:
-Aqui estêo 10 tipos de lentes (ou efeitos de lentes) muito usados em fotografia, cARCKHÉ e renderizaçêo 3D, com exemplos:
+Aqui estêo 10 tipos de lentes (ou efeitos de lentes) muito usados em fotografia, cinema e renderizaçêo 3D, com exemplos:
 
 1. **Grande Angular (Wide Angle)**
 
@@ -57,7 +57,7 @@ Aqui estêo 10 tipos de lentes (ou efeitos de lentes) muito usados em fotografia
 
 9. **Anamórfica (Anamorphic)**
 
-   * Cria proporçêo cARCKHÉtográfica widescreen e flares horizontais.
+   * Cria proporçêo cinematográfica widescreen e flares horizontais.
    * Exemplo: Usada em filmes como “Blade Runner”.
 
 10. **Lensbaby (Criativa)**

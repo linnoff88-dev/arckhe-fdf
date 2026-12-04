@@ -470,7 +470,7 @@ xl:  1280px  - Large desktop
       <div>
         <h4 class="font-semibold mb-4">Comunidade</h4>
         <ul class="space-y-2 text-sm">
-          <li><a href="#" class="text-gray-400 hover:text-white transition-colors">ARCKHÉ AI</a></li>
+          <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Arckhé</a></li>
           <li><a href="#" class="text-gray-400 hover:text-white transition-colors">ARCKHÉ.VIP</a></li>
           <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Discord</a></li>
           <li><a href="#" class="text-gray-400 hover:text-white transition-colors">GitHub</a></li>

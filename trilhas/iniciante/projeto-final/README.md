@@ -347,7 +347,7 @@ Após completar e entregar o projeto final com nota mínima de 70 pontos, você 
 - Assinado digitalmente
 - Compartilhável no LinkedIn
 
-[Saiba mais sobre certificados](../../../comunidade/certificados.md)
+[Saiba mais sobre certificados](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
@@ -376,7 +376,7 @@ Os melhores projetos serêo destacados:
 ## 📚 Recursos Úteis
 
 ### Planejamento:
-- [Template de Briefing](./templates/briefing-template.md)
+- [Template de Briefing](https://linnoff88-dev.github.io/arckhe-fdf/)
 - [Gerador de Paletas](https://coolors.co)
 - [Moodboard Pinterest](https://pinterest.com)
 
@@ -456,9 +456,9 @@ Antes de entregar, confira:
 
 **3. Avance Na Jornada**
 Escolha seu caminho:
-- [Trilha Técnico](../../tecnico/README.md) - Aprofunde habilidades
-- [Trilha Empreendedores](../../empreendedores/README.md) - Foco em negócios
-- [Trilha Masterclass](../../masterclass/README.md) - Torne-se especialista (pré-requisito: Técnico)
+- [Trilha Técnico](https://linnoff88-dev.github.io/arckhe-fdf/) - Aprofunde habilidades
+- [Trilha Empreendedores](https://linnoff88-dev.github.io/arckhe-fdf/) - Foco em negócios
+- [Trilha Masterclass](https://linnoff88-dev.github.io/arckhe-fdf/) - Torne-se especialista (pré-requisito: Técnico)
 
 **4. Contribua**
 - Dê feedback no curso
@@ -479,6 +479,6 @@ Transformou sua criatividade em realidade.
 
 Feito com ❤️ pela comunidade ARCKHÉ
 
-[← Voltar para Trilha](../README.md) | [Explorar Outras Trilhas](../../README.md)
+[← Voltar para Trilha](../README.md) | [Explorar Outras Trilhas](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 </div>

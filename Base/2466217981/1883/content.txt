@@ -205,7 +205,7 @@ Vou montar um **cheat sheet de prompts completos** (em português e inglês quan
 
 ---
 
-### 7. Criaçêo de universos cARCKHÉtográficos
+### 7. Criaçêo de universos cinematográficos
 
 * Prompt:
   "Mostre o mesmo personagem correndo em direçêo à torre ao fundo, na mesma cidade da imagem original, mantendo roupas e estilo consistentes."
@@ -263,7 +263,7 @@ Aqui estêo os principais **hacks e truques** mostrados e descobertos no vídeo 
 ### 1. Consistência de personagens
 
 * Use **sua própria foto** como base para testar consistência (rosto, roupas, detalhes).
-* Replique cenas mudando apenas **expressêo ou ambiente** para obter universos cARCKHÉtográficos.
+* Replique cenas mudando apenas **expressêo ou ambiente** para obter universos cinematográficos.
 * Exemplo:
 
   * “Make him laughing” → apenas muda expressêo.
@@ -309,7 +309,7 @@ Aqui estêo os principais **hacks e truques** mostrados e descobertos no vídeo 
 
 ---
 
-### 6. Criaçêo de universos cARCKHÉtográficos
+### 6. Criaçêo de universos cinematográficos
 
 * Ao invés de repromptar do zero, continue editando a mesma cena.
 * Hack: use prompts incrementais como “change weather”, “make him running”, “show scene from behind”.
@@ -377,14 +377,14 @@ Aqui está o resumo do vídeo sobre o **Nano Banana do Google**:
 * O **Nano Banana** é um novo modelo de IA gratuito do Google, da família **Gemini 2.5 Flash**, com foco em ediçêo e geraçêo de imagens.
 * Permite **edições avançadas em nível de Photoshop** apenas com texto, preservando alta consistência de personagens (90–95%), algo superior a MidJourney e GPT.
 * Funciona no **Gemini app** (selecionando Flash) e também no **Google AI Studio** (modo image preview).
-* Destaque para a capacidade de **manter personagens consistentes** em diferentes ângulos, poses e expressões, útil para criar universos cARCKHÉtográficos com continuidade.
+* Destaque para a capacidade de **manter personagens consistentes** em diferentes ângulos, poses e expressões, útil para criar universos cinematográficos com continuidade.
 
 ### Testes práticos mostrados
 
 * Alterações em fotos pessoais: mudar expressêo, adicionar objetos (banana, cachorro, chapéu), trocar cabelo, cenário e clima.
 * Criaçêo de cenas completas: selfies, mudanças de cenário (cidade, floresta, neve), poses de meditaçêo, etc.
 * Testes de ângulos de câmera: vista aérea, de trás, sobre o ombro, diferentes distâncias.
-* Geraçêo de **sequências cARCKHÉtográficas** com o mesmo personagem em várias cenas.
+* Geraçêo de **sequências cinematográficas** com o mesmo personagem em várias cenas.
 * Ediçêo de múltiplos personagens juntos com boa consistência.
 * Aplicações em **fotografia de produtos**: segurar objetos, mudar roupas, criar pôsteres publicitários automáticos.
 * Estilo e ambientaçêo: transformar ambientes (apartamento em art déco, estúdio gamer futurista, selva, etc.), transferir estilos artísticos (Ghibli, 2D, etc.).
@@ -400,7 +400,7 @@ Aqui está o resumo do vídeo sobre o **Nano Banana do Google**:
 ### Potenciais aplicações
 
 * Criaçêo rápida de anúncios, pôsteres e materiais de marketing.
-* Produçêo de curtas ou filmes em estilo cARCKHÉtográfico com consistência entre cenas.
+* Produçêo de curtas ou filmes em estilo cinematográfico com consistência entre cenas.
 * Visualizaçêo de interiores e arquitetura (redecoraçêo de ambientes).
 * Moda e publicidade (mudança de roupas, acessórios, produtos).
 * Geraçêo de moodboards e referências de estilo.
@@ -435,7 +435,7 @@ mas adicionou objetos novos.
   * GPT = melhor em **mudança de clima/luz**.
   * Qian = mais limitado, perde realismo.
   * Limitações: censura, erros em texto/mêos, dificuldade em objetos específicos.
-  * Potencial enorme em **publicidade, cARCKHÉ, design e marketing digital**.
+  * Potencial enorme em **publicidade, cinema, design e marketing digital**.
 
 ---
 
@@ -493,7 +493,7 @@ Vou detalhar cada sessêo do vídeo do **Nano Banana** com exemplos de prompts u
 
 ---
 
-### 5. Criaçêo de universos cARCKHÉtográficos
+### 5. Criaçêo de universos cinematográficos
 
 * Sequência de imagens que parecem frames de um filme.
 * Exemplos:
@@ -600,7 +600,7 @@ Segue a lista das sessões principais mostradas no vídeo do **Nano Banana do Go
 2. Testes com foto pessoal (expressões faciais, chapéu, cachorro, objetos, clima)
 3. Alterações de cenário (cidade, neve, outono, floresta, telhados, prédios → casas na árvore)
 4. Testes de ângulos de câmera (frente, lado, trás, aérea, drone, sobre o ombro)
-5. Criaçêo de universos cARCKHÉtográficos (sequências de cenas com mesmo personagem)
+5. Criaçêo de universos cinematográficos (sequências de cenas com mesmo personagem)
 6. Ediçêo com múltiplos personagens (selfies em grupo, combinações com outros avatares)
 7. Fotografia de produtos (inserir objetos, segurar embalagens, anúncios publicitários automáticos)
 8. Estilo e ambientaçêo (transformar interiores em art déco, gamer futurista, selva, etc.)

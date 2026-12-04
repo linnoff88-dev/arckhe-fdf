@@ -294,7 +294,7 @@ Veja as [Issues com label "good first issue"](https://github.com/ARCKHÉ/designe
 ### Design System
 
 - [Design System do Projeto](../design-system/README.md)
-- [Guia de Estilo](../design-system/style-guide.md)
+- [Guia de Estilo](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 

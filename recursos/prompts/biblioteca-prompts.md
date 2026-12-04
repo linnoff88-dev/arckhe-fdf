@@ -139,7 +139,7 @@ mystical foggy atmosphere,
 soft diffused natural light,
 magical and peaceful mood,
 professional nature photography,
-8k, detailed, cARCKHÉtic
+8k, detailed, cinematic
 ```
 
 **Uso:** Conteúdo inspiracional, meditaçêo, natureza
@@ -263,7 +263,7 @@ dramatic sky with storm clouds parting,
 magical blue and purple light rays,
 floating islands in distance,
 highly detailed digital fantasy art,
-cARCKHÉtic and majestic atmosphere,
+cinematic and majestic atmosphere,
 vibrant colors, concept art style,
 8k, ultra detailed
 ```
@@ -523,7 +523,7 @@ digital particles and connections,
 sleek and modern aesthetic,
 high-tech atmosphere,
 professional tech illustration,
-8k, detailed, cARCKHÉtic
+8k, detailed, cinematic
 ```
 
 **Uso:** Tech, IA, inovaçêo
@@ -538,7 +538,7 @@ neon signs in pink and blue,
 rain-slicked streets reflecting lights,
 futuristic buildings and technology,
 atmospheric and moody,
-cARCKHÉtic sci-fi photography,
+cinematic sci-fi photography,
 detailed, 8k, dramatic
 ```
 
@@ -604,7 +604,7 @@ Criou um prompt incrível? Compartilhe com a comunidade!
 
 Novos prompts adicionados semanalmente.
 
-[Voltar ao Início](../../README.md) | [Recursos](../README.md)
+[Voltar ao Início](../https://linnoff88-dev.github.io/arckhe-fdf/) | [Recursos](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 Feito com ❤️ pela comunidade ARCKHÉ
 

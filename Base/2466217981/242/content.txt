@@ -418,7 +418,7 @@ Data: 2025-01-16T02:01:02+00:00
 Texto:
 ### Anatomia de um Bom Prompt 
  
-Prompt: Um adorável, gordinho filhote de gato tabby com uma barriga redonda e grandes olhos, representado em estilo chibi. O gato é levemente fofo com uma textura de pelúcia e é renderizado em tons pastéis. O fundo é limpo e apresenta luz natural. O estilo combina elementos da Pixar e Disney, renderizado em 3D com super detalhes e alta resoluçêo. A estética é minimalista com uma paleta de cores neutras e sombreamento sutil. O design inclui elementos interativos e uma aparência moderna e refinada. A imagem é criada usando Unreal Engine 5, com composiçêo cARCKHÉtográfica e retratos realistas e hiper-detalhados, adequados para arte de jogos 3D. A iluminaçêo é suave e cARCKHÉtográfica, com luz de borda, luz suave e luz de borda de filme, renderizada no CARCKHÉ4D, alcançando um alto nível de detalhe e realismo em uma resoluçêo de 8k. 
+Prompt: Um adorável, gordinho filhote de gato tabby com uma barriga redonda e grandes olhos, representado em estilo chibi. O gato é levemente fofo com uma textura de pelúcia e é renderizado em tons pastéis. O fundo é limpo e apresenta luz natural. O estilo combina elementos da Pixar e Disney, renderizado em 3D com super detalhes e alta resoluçêo. A estética é minimalista com uma paleta de cores neutras e sombreamento sutil. O design inclui elementos interativos e uma aparência moderna e refinada. A imagem é criada usando Unreal Engine 5, com composiçêo cinematográfica e retratos realistas e hiper-detalhados, adequados para arte de jogos 3D. A iluminaçêo é suave e cinematográfica, com luz de borda, luz suave e luz de borda de filme, renderizada no Cinema4D, alcançando um alto nível de detalhe e realismo em uma resoluçêo de 8k. 
  
 ### Categorias 
  
@@ -429,8 +429,8 @@ Prompt: Um adorável, gordinho filhote de gato tabby com uma barriga redonda e g
 5. Resoluçêo: Alta resoluçêo, 8k 
 6. Detalhes Adicionais: Grandes olhos, chibi, pelúcia fofa, levemente fofo 
 7. Cor: Tons pastéis, paleta de cores neutras 
-8. Iluminaçêo: Luz natural, iluminaçêo cARCKHÉtográfica, luz de borda, luz suave, luz de borda de filme 
-9. Observações: Fundo limpo, 3D minimalista, sombreamento sutil, elementos interativos, estética moderna e refinada, gráficos 3D para web, composiçêo cARCKHÉtográfica, retratos hiper-detalhados realistas 
+8. Iluminaçêo: Luz natural, iluminaçêo cinematográfica, luz de borda, luz suave, luz de borda de filme 
+9. Observações: Fundo limpo, 3D minimalista, sombreamento sutil, elementos interativos, estética moderna e refinada, gráficos 3D para web, composiçêo cinematográfica, retratos hiper-detalhados realistas 
 10. Prompt Negativo: Nêo especificado 
 11. Ambiente: Nêo especificado 
 12. Pose: Nêo especificado 

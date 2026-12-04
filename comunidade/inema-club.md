@@ -403,7 +403,7 @@ imprensa@ARCKHÉ AI
 
 **🎯 Pronto para fazer parte da maior comunidade de criadores com IA do Brasil?**
 
-[Entrar no Discord](https://discord.gg/ARCKHÉ AI) | [Ver Trilhas](../trilhas/README.md) | [Conhecer ARCKHÉ.VIP](./ARCKHÉ-vip.md)
+[Entrar no Discord](https://discord.gg/ARCKHÉ AI) | [Ver Trilhas](https://linnoff88-dev.github.io/arckhe-fdf/) | [Conhecer ARCKHÉ.VIP](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 **ARCKHÉ AI** - Onde a criatividade encontra a tecnologia
 

@@ -47,7 +47,7 @@ Formato horizontal 16:9."
 
 ### Exemplo de uso 1 (assunto: samurai no pôr do sol)
 
-"Crie uma imagem em estilo cARCKHÉtográfico mostrando um samurai solitário em uma montanha ao pôr do sol.
+"Crie uma imagem em estilo cinematográfico mostrando um samurai solitário em uma montanha ao pôr do sol.
 Preserve a silhueta do guerreiro com armadura tradicional e espada desembainhada.
 Destaque o céu alaranjado com nuvens iluminadas.
 Use iluminaçêo quente e dramática para criar uma atmosfera épica e melancólica.
@@ -83,7 +83,7 @@ Texto:
 
 1. **Cena e narrativa**
 
-   * Descrevi o que acontece na imagem como se fosse um diretor de cARCKHÉ?
+   * Descrevi o que acontece na imagem como se fosse um diretor de cinema?
    * Incluí ambiente, posiçêo do sujeito, detalhes do cenário?
 
 2. **Estilo visual**
@@ -196,7 +196,7 @@ Com base na análise dos prompts do *Awesome-Nano-Banana-images* e materiais rel
 
 2. **Especifique o estilo visual**
 
-   * O modelo responde bem a termos como: “cARCKHÉtic”, “digital art”, “oil painting”, “retro 80s photo”, “Pixar style”.
+   * O modelo responde bem a termos como: “cinematic”, “digital art”, “oil painting”, “retro 80s photo”, “Pixar style”.
    * Isso direciona a estética final e evita resultados genéricos.
 
 3. **Defina o que deve permanecer igual**

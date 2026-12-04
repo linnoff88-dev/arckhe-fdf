@@ -149,7 +149,7 @@ O rosto deve permanecer fiel à foto, transmitindo autoridade e proximidade."
 
 **Prompt para ChatGPT**
 "Reescreva um prompt para o Gemini que aplique estilo de podcast profissional a uma foto.
-Inclua fundo escuro, iluminaçêo de estúdio, microfone em primeiro plano e acabamento cARCKHÉtográfico.
+Inclua fundo escuro, iluminaçêo de estúdio, microfone em primeiro plano e acabamento cinematográfico.
 O rosto original deve ser preservado sem alterações expressivas."
 
 ---
@@ -163,10 +163,10 @@ com reflexos sutis e acabamento de apresentaçêo profissional."
 
 ---
 
-## 5. Cena CARCKHÉtográfica (O Poderoso Chefêo)
+## 5. Cena Cinematográfica (O Poderoso Chefêo)
 
 **Prompt para ChatGPT**
-"Reescreva um prompt para o Gemini que crie uma cena cARCKHÉtográfica inspirada em filmes de máfia como 'O Poderoso Chefêo'.
+"Reescreva um prompt para o Gemini que crie uma cena cinematográfica inspirada em filmes de máfia como 'O Poderoso Chefêo'.
 A pessoa da foto deve aparecer com feições preservadas, usando terno preto elegante, com iluminaçêo lateral dramática
 e fundo esfumaçado em clima de suspense."
 
@@ -301,7 +301,7 @@ Aplique o estilo de uma sessêo fotográfica profissional de podcast:
 - Fundo escuro com iluminaçêo de estúdio.  
 - Microfone de podcast visível em primeiro plano.  
 - Estilo moderno e consistente, como capa de conteúdo de mídia digital.  
-- Cores neutras e acabamento cARCKHÉtográfico.
+- Cores neutras e acabamento cinematográfico.
 
 ```---
 
@@ -315,9 +315,9 @@ Ana```lise o screenshot fornecido e crie um mockup polido e profissional:
 
 -```--
 
-### 5. Cena CARCKHÉtográfica (O Poderoso Chefêo)
+### 5. Cena Cinematográfica (O Poderoso Chefêo)
 
-Crie``` uma cena cARCKHÉtográfica inspirada em pôsteres clássicos de filmes de máfia, como "O Poderoso Chefêo".  
+Crie``` uma cena cinematográfica inspirada em pôsteres clássicos de filmes de máfia, como "O Poderoso Chefêo".  
 Use iluminaçêo escura, fundo dramático e atmosfera de suspense.  
 Coloque a pessoa da imagem fornecida como personagem principal, mantendo as feições originais.  
 Vista-a com terno preto elegante e adicione detalhes como luz lateral suave e fundo esfumaçado.
@@ -402,7 +402,7 @@ Texto:
    * Exemplo citado: “Digitize any screenshot into a beautiful mockup on brand.”
    * Útil para criar apresentações e material de marketing sem design manual.
 
-5. **Cenas cARCKHÉtográficas**
+5. **Cenas cinematográficas**
 
    * Exemplo com o **pôster do filme O Poderoso Chefêo**:
 

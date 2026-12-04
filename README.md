@@ -4,7 +4,7 @@
 ## *Criatividade Amplificada com IA*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fdf/FDF/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fdf/)
 [![Community](https://img.shields.io/badge/Community-ARCKHÉ AI-green)](https://linnoff88-dev.github.io/arckhe-fdf)
 
 > **Democratizando o acesso à criação de imagens profissionais com IA através de educação gratuita e comunidades ativas.**
@@ -46,7 +46,7 @@ Escolha a trilha ideal para seu perfil:
 
 ---
 
-### ⚡ [Trilha Técnico](./trilhas/tecnico/README.md)
+### ⚡ [Trilha Técnico](https://linnoff88-dev.github.io/arckhe-fdf/)
 **Para:** Profissionais de áreas criativas (marketing, social media, empreendedores)
 
 - **Duração:** 6 semanas | 50 horas
@@ -59,11 +59,11 @@ Escolha a trilha ideal para seu perfil:
   - Aplicações para negócios
 - **Projeto Final:** Identidade visual completa de uma marca
 
-[👉 Começar Trilha Técnico](./trilhas/tecnico/README.md)
+[👉 Começar Trilha Técnico](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
-### 👑 [Trilha Masterclass](./trilhas/masterclass/README.md)
+### 👑 [Trilha Masterclass](https://linnoff88-dev.github.io/arckhe-fdf/)
 **Para:** Designers, artistas e criativos que querem se especializar em IA
 
 - **Duração:** 8 semanas | 70 horas
@@ -77,11 +77,11 @@ Escolha a trilha ideal para seu perfil:
   - Comunidade e liderança
 - **Projeto Final:** Portfolio completo + 3 projetos profissionais especializados
 
-[👉 Começar Trilha Masterclass](./trilhas/masterclass/README.md)
+[👉 Começar Trilha Masterclass](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
-### 💼 [Trilha Empreendedores](./trilhas/empreendedores/README.md)
+### 💼 [Trilha Empreendedores](https://linnoff88-dev.github.io/arckhe-fdf/)
 **Para:** Donos de negócio, freelancers, creators
 
 - **Duração:** 5 semanas | 40 horas
@@ -93,7 +93,7 @@ Escolha a trilha ideal para seu perfil:
   - Do zero ao resultado
 - **Projeto Final:** Campanha visual completa para seu negócio
 
-[👉 Começar Trilha Empreendedores](./trilhas/empreendedores/README.md)
+[👉 Começar Trilha Empreendedores](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
@@ -113,7 +113,7 @@ A comunidade aberta para todos os alunos:
 
 ---
 
-### ✨ [ARCKHÉ AI.VIP](./comunidade/arckhe-vip.md) - Premium
+### ✨ [ARCKHÉ AI.VIP](https://linnoff88-dev.github.io/arckhe-fdf/) - Premium
 Comunidade premium com benefícios exclusivos:
 
 - ⭐ Tudo do ARCKHÉ AI +
@@ -124,7 +124,7 @@ Comunidade premium com benefícios exclusivos:
 - ⭐ Certificações avançadas
 - ⭐ Vagas de emprego e freelas
 
-[👉 Conhecer ARCKHÉ AI.VIP](./comunidade/arckhe-vip.md)
+[👉 Conhecer ARCKHÉ AI.VIP](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
@@ -133,13 +133,13 @@ Comunidade premium com benefícios exclusivos:
 ### [Biblioteca de Prompts](./recursos/prompts/biblioteca-prompts.md)
 Mais de 100 prompts prontos para usar, organizados por categoria e nível de dificuldade.
 
-### [Galeria de Referências](./recursos/referencias/)
+### [Galeria de Referências](https://linnoff88-dev.github.io/arckhe-fdf/)
 Moodboards, exemplos e inspirações visuais curadas pela comunidade.
 
-### [Checklists](./recursos/checklists/)
+### [Checklists](https://linnoff88-dev.github.io/arckhe-fdf/)
 Listas de verificação para projetos, qualidade e processos criativos.
 
-### [Glossário](./recursos/glossario.md)
+### [Glossário](https://linnoff88-dev.github.io/arckhe-fdf/)
 Termos essenciais de design, IA e criação visual.
 
 ---
@@ -203,8 +203,8 @@ Este é um projeto open-source e sua contribuição é muito bem-vinda!
 
 - [Guia de Instalação](./docs/guia-instalacao.md)
 - [Como Contribuir](./docs/contributing.md)
-- [Roadmap](./docs/roadmap.md)
-- [FAQ](./docs/faq.md)
+- [Roadmap](https://linnoff88-dev.github.io/arckhe-fdf/docs/)
+- [FAQ](https://linnoff88-dev.github.io/arckhe-fdf/docs/)
 
 ---
 
@@ -223,9 +223,9 @@ Este projeto está licenciado sob a [Licença MIT](./LICENSE) - veja o arquivo L
 ## 💬 Contato e Suporte
 
 - 💬 **Discord:** Em breve
-- 🐙 **GitHub Discussions:** [Discussões](https://github.com/linnoff88-dev/FDF/discussions)
+- 🐙 **GitHub Discussions:** [Discussões](https://github.com/linnoff88-dev/arckhe-fdf//discussions)
 - 📧 **Email:** linnoff88-dev@gmail.com
-- 🌐 **Website:** [https://linnoff88-dev.github.io/arckhe-fdf/FDF](https://linnoff88-dev.github.io/arckhe-fdf/FDF/)
+- 🌐 **Website:** [https://linnoff88-dev.github.io/arckhe-fdf/FDF](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
@@ -244,6 +244,6 @@ Este projeto é possível graças a:
 
 Feito com ❤️ pela comunidade ARCKHÉ AI
 
-[🌐 Website](https://linnoff88-dev.github.io/arckhe-fdf/FDF/) • [📚 Documentação](./docs/) • [💬 Discussões](https://github.com/linnoff88-dev/FDF/discussions) • [⭐ GitHub](https://github.com/linnoff88-dev/FDF)
+[🌐 Website](https://linnoff88-dev.github.io/arckhe-fdf/) • [📚 Documentação](./docs/) • [💬 Discussões](https://github.com/linnoff88-dev/arckhe-fdf//discussions) • [⭐ GitHub](https://github.com/linnoff88-dev/arckhe-fdf)
 
 </div>
