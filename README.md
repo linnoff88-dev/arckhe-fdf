@@ -5,7 +5,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue)](https://linnoff88-dev.github.io/arckhe-fdf/)
-[![Community](https://img.shields.io/badge/Community-ARCKHÉ AI-green)](https://linnoff88-dev.github.io/arckhe-fdf)
+[![Community](https://img.shields.io/badge/Community-ARCKHÉ AI-green)](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 > **Democratizando o acesso à criação de imagens profissionais com IA através de educação gratuita e comunidades ativas.**
 
@@ -225,7 +225,7 @@ Este projeto está licenciado sob a [Licença MIT](./LICENSE) - veja o arquivo L
 - 💬 **Discord:** Em breve
 - 🐙 **GitHub Discussions:** [Discussões](https://github.com/linnoff88-dev/arckhe-fdf//discussions)
 - 📧 **Email:** linnoff88-dev@gmail.com
-- 🌐 **Website:** [https://linnoff88-dev.github.io/arckhe-fdf/FDF](https://linnoff88-dev.github.io/arckhe-fdf/)
+- 🌐 **Website:** [https://linnoff88-dev.github.io/arckhe-fdf/FDF/](https://linnoff88-dev.github.io/arckhe-fdf/)
 
 ---
 
